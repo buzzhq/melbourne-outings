@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-03",
+ "edition": 7,
+ "title": "Week of Thu 3 Dec 2026",
+ "items": [
+  {
+   "section": "Hikes",
+   "name": "Lake Circuit Trail, Lysterfield Park",
+   "url": "https://www.parks.vic.gov.au/places-to-see/parks/lysterfield-park/things-to-do/lake-circuit-trail",
+   "when": "Any day (dawn or dusk for kangaroos, and to beat the heat)",
+   "venue": "Lysterfield Park, about 35 km SE of the CBD",
+   "price": "Free",
+   "note": "A mostly flat 5.5 km gravel loop around the lake (about 1.5 hrs) with wallabies and three jetties; finish with a swim at the two walk-in beaches near Beach Carpark (unpatrolled). Summer reminder: Parks Victoria closes many parks on Extreme fire danger days, so check VicEmergency before you go."
+  },
+  {
+   "section": "Hikes",
+   "name": "Coppins Track, Mornington Peninsula NP",
+   "url": "https://www.parks.vic.gov.au/places-to-see/sites/coppins-track",
+   "when": "Any day",
+   "venue": "Sorrento Ocean Beach to Diamond Bay",
+   "price": "Free",
+   "note": "A clifftop walk through coastal scrub with lookout platforms over Bass Strait; start and finish at Sorrento Ocean Beach, which has a café and a patrolled surf beach for a post-walk dip. Stay on the path (snakes and unstable cliffs)."
+  },
+  {
+   "section": "Hikes",
+   "name": "Cape Woolamai walks, Phillip Island",
+   "url": "https://www.penguins.org.au/attractions/reserves/cape-woolamai/",
+   "when": "Any day (check tides)",
+   "venue": "Cape Woolamai Beach car park, Phillip Island (about 2 hrs from Melbourne)",
+   "price": "Free",
+   "note": "4–8 km loops to the granite Pinnacles and the island's highest point (112 m), with views to Wilsons Prom on clear days. Exposed, so carry water; Cleeland Bight can be impassable at very high tide."
+  },
+  {
+   "section": "Hikes",
+   "name": "Mt Stirling Summit Loop",
+   "url": "https://www.mtbuller.com.au/summer/walking-trail/mt-stirling-summit-loop",
+   "when": "Any day (trail listed as open)",
+   "venue": "Telephone Box Junction, Mt Stirling (about 3 hrs from Melbourne)",
+   "price": "Free",
+   "note": "An intermediate 16 km alpine loop via Bluff Spur Hut with a short, steep side trip to the 1,749 m summit: cooler air when Melbourne swelters. Pair it with the Mt Buller bike-park opening below."
+  },
+  {
+   "section": "Bike",
+   "name": "Mt Buller mountain biking: lifted season opens",
+   "url": "https://www.mtbuller.com.au/summer/things-to-do/biking",
+   "when": "From Sat 5 Dec; chairlift Fri–Mon in Dec, then daily from 26 Dec, 10am–4pm",
+   "venue": "Mt Buller (about 3 hrs from Melbourne)",
+   "note": "News: the lifted season opens this Saturday, with Victoria's only MTB chairlift (Northside Express), gravity shuttles and about 100 km of trails, including 10 km of new ones."
+  },
+  {
+   "section": "Bike",
+   "name": "Grand Ridge Rail Trail",
+   "url": "https://www.railtrails.org.au/trails/grand-ridge-rail-trail/",
+   "when": "Any day",
+   "venue": "Mirboo North to Boolarra, Strzelecki Ranges (about 160 km east of Melbourne)",
+   "price": "Free",
+   "note": "A 13 km forest trail with historic brick culverts; start at Mirboo North and coast downhill to Boolarra, then ride back up to the brewery pub and bakery."
+  },
+  {
+   "section": "Bike",
+   "name": "Merri Creek Trail",
+   "url": "https://www.timeout.com/melbourne/things-to-do/supercharge-your-sunday-ride-with-this-curated-cycling-route-through-melbourne",
+   "when": "Any day",
+   "venue": "Coburg Lake Reserve to Fitzroy North (full trail 21 km)",
+   "price": "Free",
+   "note": "An easy inner-north ride along a rehabilitated creek through parklands and community gardens, with coffee stops just off the path in Brunswick East."
+  },
+  {
+   "section": "Music",
+   "name": "A Perfect Circle, with Puscifer and Dave Hill",
+   "url": "https://rodlaverarena.com.au/event/a-perfect-circle-melbourne-2026/",
+   "when": "Sun 6 Dec, 6:45pm",
+   "end": "2026-12-06",
+   "venue": "Rod Laver Arena",
+   "note": "This Sunday: Maynard James Keenan's band return to Melbourne for the first time since 2013, with his other project Puscifer in support; a double dose of Keenan."
+  },
+  {
+   "section": "Music",
+   "name": "James Blake: Trying Times Australia Tour",
+   "url": "https://margaretcourtarena.com.au/event/james-blake-trying-times-australia-tour-melbourne-2026/",
+   "when": "Sat 5 Dec, gates 6:30pm (Blake on about 9pm)",
+   "end": "2026-12-05",
+   "venue": "Margaret Court Arena",
+   "note": "This Saturday: the Grammy- and Mercury-winning singer-producer (Beyoncé, Frank Ocean, Kendrick Lamar collaborator) in Melbourne for the first time since 2019."
+  },
+  {
+   "section": "Music",
+   "name": "MSO: Handel's Messiah",
+   "url": "https://www.mso.com.au/performance/2026-handels-messiah",
+   "when": "Sat 5 Dec 7pm, Sun 6 Dec 5pm",
+   "end": "2026-12-06",
+   "venue": "Hamer Hall, Arts Centre Melbourne",
+   "price": "Adult $51–$159",
+   "note": "This weekend: the Melbourne Symphony Orchestra's Christmas-season Messiah, Hallelujah chorus and all."
+  },
+  {
+   "section": "Music",
+   "name": "MSO: Home Alone in Concert",
+   "url": "https://www.mso.com.au/performance/2026-home-alone-in-concert",
+   "when": "Fri 11 Dec 7:30pm, Sat 12 Dec 1pm, Sun 13 Dec 2pm",
+   "end": "2026-12-13",
+   "venue": "Hamer Hall, Arts Centre Melbourne",
+   "price": "Adult $86–$155",
+   "note": "The film on the big screen with the MSO playing John Williams' score live; a family Christmas outing (note the Sat matinee moved to 1pm)."
+  },
+  {
+   "section": "Tours",
+   "top": true,
+   "name": "Jimmy Barnes: Behind the Songs Tour",
+   "url": "https://themusic.com.au/news/jimmy-barnes-announces-behind-the-songs-2027-australian-tour/DU-zAQADAgU/30-11-26",
+   "when": "Thu 18 Feb 2027",
+   "end": "2027-02-18",
+   "venue": "Palais Theatre, St Kilda",
+   "note": "Just announced: an up-close acoustic night of hits and stories from the Cold Chisel days to his solo career, with his band including Mahalia Barnes. General sale today (Thu 3 Dec) 10am."
+  },
+  {
+   "section": "Tours",
+   "name": "Black Label Society, with Zakk Sabbath",
+   "url": "https://themusic.com.au/news/black-label-society-announce-2027-australian-tour/svIIpKemqag/01-12-26",
+   "when": "Sat 8 May 2027",
+   "end": "2027-05-08",
+   "venue": "Festival Hall, West Melbourne",
+   "note": "Just announced: Ozzy Osbourne's long-time guitarist Zakk Wylde brings his band back for the first time since 2015, with his Black Sabbath tribute opening. Live Nation presale Fri 4 Dec 11am; general sale Mon 7 Dec 12pm."
+  },
+  {
+   "section": "Tours",
+   "name": "En Vogue",
+   "url": "https://au.rollingstone.com/music/music-news/en-vogue-australia-tour-2027-103863/",
+   "when": "Sun 28 Feb 2027",
+   "end": "2027-02-28",
+   "venue": "Live at the Gardens, Royal Botanic Gardens Melbourne",
+   "note": "Just announced: the Rock and Roll Hall of Fame R&B group's first Australian tour in ten years, marking 35 years of Funky Divas (Free Your Mind, Whatta Man). Presale today 10am; general sale Fri 4 Dec 10am."
+  },
+  {
+   "section": "Tours",
+   "name": "Leon Bridges, with 54 Ultra and Surprise Chef",
+   "url": "https://liveatthegardens.com.au/upcoming/",
+   "when": "Sat 6 & Sun 7 Mar 2027",
+   "end": "2027-03-07",
+   "venue": "Live at the Gardens, Royal Botanic Gardens Melbourne",
+   "note": "The Texas soul singer (Coming Home, River) plays two open-air nights in the Gardens; on sale now."
+  },
+  {
+   "section": "Tours",
+   "name": "New Found Glory, Alkaline Trio and Motion City Soundtrack",
+   "url": "https://au.rollingstone.com/music/music-news/new-found-glory-alkaline-trio-motion-city-soundtrack-australian-tour-2027-103903/",
+   "when": "Wed 12 May 2027",
+   "end": "2027-05-12",
+   "venue": "Forum Melbourne",
+   "note": "Just announced: a pop-punk triple bill for New Found Glory's 30th, with Motion City Soundtrack playing Commit This To Memory in full. Presale Tue 8 Dec 11am; general sale Fri 11 Dec 11am."
+  },
+  {
+   "section": "Comedy",
+   "top": true,
+   "name": "Tony Hinchcliffe: Live Down Under",
+   "url": "https://www.tegdainty.com/tour/th27/",
+   "when": "Wed 21 – Sun 25 Jul 2027, 8pm",
+   "end": "2027-07-25",
+   "venue": "Crown Live, Southbank",
+   "note": "Just announced: the Kill Tony host and master roaster's biggest Australian tour, opening in Melbourne; his Netflix special Man of the People came out in June. General sale today (Thu 3 Dec) 10am via Crown Live."
+  },
+  {
+   "section": "Comedy",
+   "name": "Gabriel Iglesias: The 1976 Tour",
+   "url": "https://rodlaverarena.com.au/event/gabriel-iglesias-the-1976-tour-a-fluffy-celebration-melbourne-2026/",
+   "when": "Sat 12 Dec, 8pm",
+   "end": "2026-12-12",
+   "venue": "Rod Laver Arena",
+   "note": "Reminder: \"Fluffy\" plays Rod Laver Arena next Saturday, his big storytelling show after the Netflix special Legend of Fluffy. No other big new international comedy tours were announced this week."
+  },
+  {
+   "section": "Sport",
+   "top": true,
+   "name": "Capital.com Australian Open (golf), with Rory McIlroy",
+   "url": "https://www.visitvictoria.com/regions/melbourne/whats-on/sports/capitalcom-australian-open",
+   "when": "Thu 3 – Sun 6 Dec",
+   "end": "2026-12-06",
+   "venue": "Kingston Heath Golf Club, Heatherton",
+   "price": "From $21.50; under-17s free",
+   "note": "On now: Rory McIlroy headlines the national open at Kingston Heath, a short drive from Bentleigh East; a cheap course pass lets you follow the players up close."
+  },
+  {
+   "section": "Sport",
+   "name": "WWE Australia Live Tour",
+   "url": "https://rodlaverarena.com.au/event/wwe-australia-live-tour-melbourne-2026/",
+   "when": "Wed 9 Dec, 7:30pm",
+   "end": "2026-12-09",
+   "venue": "Rod Laver Arena",
+   "note": "Cody Rhodes, CM Punk, Kevin Owens and Sami Zayn in a Fatal Four-Way for the Undisputed WWE Championship."
+  },
+  {
+   "section": "Sport",
+   "name": "BBL|16: Melbourne Stars v Brisbane Heat",
+   "url": "https://www.melbournestars.com.au/news/4534425/bbl16-fixture-stars-to-light-up-melbourne",
+   "when": "Mon 21 Dec, 7:15pm",
+   "end": "2026-12-21",
+   "venue": "Junction Oval, St Kilda",
+   "note": "Big Bash under Junction Oval's new lights in the first week of the school holidays; a smaller, closer ground than the MCG."
+  },
+  {
+   "section": "Sport",
+   "name": "BBL|16: Melbourne Renegades v Sydney Sixers (New Year's Day)",
+   "url": "https://www.melbournerenegades.com.au/news/4534459/two-derbies-and-new-years-day-at-the-mcg-headline-renegades-bbl16-fixtures",
+   "when": "Fri 1 Jan 2027, 4pm",
+   "end": "2027-01-01",
+   "venue": "MCG",
+   "note": "A family-friendly afternoon start at the Renegades' new home ground against last season's runners-up."
+  },
+  {
+   "section": "Sport",
+   "name": "Kooyong Classic",
+   "url": "https://www.kooyongclassic.com.au/kooyong-tickets",
+   "when": "Tue 12 – Thu 14 Jan 2027",
+   "end": "2027-01-14",
+   "venue": "Kooyong Lawn Tennis Club, Glenferrie Rd",
+   "price": "GA adult $45",
+   "note": "The traditional Australian Open warm-up exhibition: see top players up close at the old Kooyong stadium the week before the AO."
+  },
+  {
+   "section": "Basketball",
+   "name": "Melbourne United v Brisbane Bullets (Member Appreciation Game)",
+   "url": "https://johncainarena.com.au/event/melbourne-united-vs-brisbane-bullets-round-11-2026-27/",
+   "when": "Sun 6 Dec, 3pm (gates 1:30pm)",
+   "end": "2026-12-06",
+   "venue": "John Cain Arena",
+   "note": "This Sunday afternoon: an easy family slot, with Joe Ingles back in United colours this season."
+  },
+  {
+   "section": "Basketball",
+   "name": "Melbourne United v Tasmania JackJumpers (Bass Strait Battle)",
+   "url": "https://johncainarena.com.au/event/melbourne-united-vs-tasmania-jackjumpers-round-12-2026-27/",
+   "when": "Sat 12 Dec, 7:30pm",
+   "end": "2026-12-12",
+   "venue": "John Cain Arena",
+   "note": "United's first home Bass Strait Battle, a Saturday primetime game."
+  },
+  {
+   "section": "Basketball",
+   "name": "SE Melbourne Phoenix v Perth Wildcats (regional game)",
+   "url": "https://www.semphoenix.com.au/news/phoenix-regional-game-tickets-now-on-sale",
+   "when": "Sun 13 Dec, 5pm",
+   "end": "2026-12-13",
+   "venue": "Gippsland Regional Indoor Sports Stadium, Traralgon",
+   "note": "The Phoenix's annual Gippsland game in a 3,000-seat stadium, where they win two in three."
+  },
+  {
+   "section": "Basketball",
+   "name": "SE Melbourne Phoenix v Sydney Kings (open-air Christmas Spectacular)",
+   "url": "https://johncainarena.com.au/event/south-east-melbourne-phoenix-vs-sydney-kings-round-13-2026-27/",
+   "when": "Sat 19 Dec, 8pm",
+   "end": "2026-12-19",
+   "venue": "John Cain Arena (roof open)",
+   "note": "Basketball under the stars with the arena roof open, against the Kings."
+  },
+  {
+   "section": "Basketball",
+   "name": "Melbourne United v Cairns Taipans (Open Air Game)",
+   "url": "https://johncainarena.com.au/event/melbourne-united-vs-cairns-taipans-round-14-2026-27/",
+   "when": "Wed 23 Dec, 8pm",
+   "end": "2026-12-23",
+   "venue": "John Cain Arena (roof open)",
+   "note": "United's original open-air game and last home game before the Australian Open road trip."
+  },
+  {
+   "section": "Theatre",
+   "name": "Elf The Musical",
+   "url": "https://elfthemusical.com.au/",
+   "when": "Now until Sun 27 Dec",
+   "end": "2026-12-27",
+   "venue": "Crown Live, Southbank",
+   "note": "News: the season has been extended to 27 December. The Broadway musical of the Will Ferrell film, a festive family night out; buy 4 tickets and save $40 on Tue–Fri and Sun evenings."
+  },
+  {
+   "section": "Theatre",
+   "name": "The Castle On Stage",
+   "url": "https://thecastleonstage.com.au/tickets/melbourne/",
+   "when": "From Tue 23 Mar 2027",
+   "end": "2027-05-16",
+   "venue": "Her Majesty's Theatre",
+   "note": "The new stage version of the beloved Aussie film, co-produced by Working Dog (the film's creators) and Michael Cassel Group; on sale now through Ticketek."
+  },
+  {
+   "section": "Theatre",
+   "name": "Little Shop of Horrors",
+   "url": "https://www.athenaeumtheatre.com.au/shows/little-shop-of-horrors",
+   "when": "Wed 5 – Sun 16 May 2027",
+   "end": "2027-05-16",
+   "venue": "Athenaeum Theatre",
+   "note": "Two weeks only: the sold-out cult musical about a man-eating plant, with Alan Menken's '60s doo-wop and rock 'n' roll score and big puppetry."
+  },
+  {
+   "section": "Exhibitions",
+   "name": "NGV Triennial 2026: opening day",
+   "url": "https://www.ngv.vic.gov.au/exhibition/triennial-2026/",
+   "when": "Opens Sun 13 Dec (runs to Sun 11 Apr 2027)",
+   "end": "2027-04-11",
+   "venue": "NGV International, St Kilda Rd",
+   "price": "Free",
+   "note": "News: opens next week across all four levels with 80+ projects (Jenny Holzer, Wolfgang Tillmans, Zanele Muholi and more); opening-day talks and performance 11:30am–4:30pm."
+  },
+  {
+   "section": "Exhibitions",
+   "name": "Kent Monkman: Miss Chief's Picture Show",
+   "url": "https://whatson.melbourne.vic.gov.au/things-to-do/kent-monkman-miss-chiefs-picture-show",
+   "when": "Fri 11 Dec – Sun 21 Feb 2027",
+   "end": "2027-02-21",
+   "venue": "ACCA, 111 Sturt St, Southbank",
+   "price": "Free",
+   "note": "The celebrated Cree artist's first Australian solo show, with new work and a live performance on opening night; curator walkthrough Sat 12 Dec 1–2pm."
+  },
+  {
+   "section": "Exhibitions",
+   "name": "Squish, Twist, Fizz: Mika Rottenberg for Kids",
+   "url": "https://www.ngv.vic.gov.au/exhibition/squish-twist-fizz/",
+   "when": "From Sun 13 Dec, daily 10am–5pm (to 11 Apr 2027)",
+   "end": "2027-04-11",
+   "venue": "NGV International, Ground Level",
+   "price": "Free",
+   "note": "A hands-on kids' show built around Rottenberg's video Cosmic Generator, with drawing, light and sound play; no booking needed. A good school-holiday stop with the Triennial."
+  },
+  {
+   "section": "Exhibitions",
+   "name": "Eric Thake: Do You See What I See?",
+   "url": "https://geelonggallery.org.au/exhibitions/eric-thake-do-you-see-what-i-see/",
+   "when": "Until Mon 8 Mar 2027",
+   "end": "2027-03-08",
+   "venue": "Geelong Gallery",
+   "price": "Adult $15",
+   "note": "A survey of the Melbourne modernist (1904–1982) whose prints, paintings and photographs turned the everyday surreal with whimsical humour, including his annual Christmas cards; 400 m from Geelong station."
+  },
+  {
+   "section": "Exhibitions",
+   "name": "Oz Comic-Con Melbourne Xmas Edition",
+   "url": "https://www.mcec.com.au/whats-on/2026/10/oz-comic-con-2026-christmas-edition",
+   "when": "Sat 5 – Sun 6 Dec, 9:30am–4:30pm",
+   "end": "2026-12-06",
+   "venue": "Melbourne Convention and Exhibition Centre, South Wharf",
+   "price": "GA $45 a day (with one free child ticket option), $65 weekend",
+   "note": "This weekend: cosplay, artist alley, games and pop-culture stalls in a festive edition, handy for geeky Christmas gifts."
+  },
+  {
+   "section": "Markets",
+   "name": "Chanukah: Pillars of Light 2026",
+   "url": "https://fedsquare.com/events/pillars-of-light",
+   "when": "Fri 4 Dec 4–7pm, Sun 6 Dec 5–8pm, then nightly to Fri 11 Dec",
+   "end": "2026-12-11",
+   "venue": "Federation Square",
+   "price": "Free",
+   "note": "News: starts tomorrow with Deborah Conway and Willy Zygier performing on Fri 4 Dec; a week of nightly Chanukah events (none on Sat 5 Dec)."
+  },
+  {
+   "section": "Markets",
+   "name": "The Big Design Market",
+   "url": "https://thebigdesignmarket.com/melbourne/",
+   "when": "Fri 4 – Sun 6 Dec",
+   "end": "2026-12-06",
+   "venue": "Royal Exhibition Building, Carlton",
+   "price": "Adults $8 + booking fee",
+   "note": "This weekend: a big independent design market in the heritage Exhibition Building, made for Christmas gift shopping."
+  },
+  {
+   "section": "Markets",
+   "name": "The Grand Pinoy Christmas Fiesta: Himig ng Pasko",
+   "url": "https://qvm.com.au/whats-on/the-grand-pinoy-christmas-fiesta-himig-ng-pasko/",
+   "when": "Sat 5 & Sun 6 Dec, 9am–4pm",
+   "end": "2026-12-06",
+   "venue": "Queen Victoria Market, C & D Sheds",
+   "price": "Free",
+   "note": "This weekend: Filipino food vendors, lantern displays, live entertainment and carols, all undercover."
+  },
+  {
+   "section": "Markets",
+   "name": "Gasworks Night Market: Xmas in the Glade",
+   "url": "https://www.rosestmarket.com.au/upcoming-events",
+   "when": "Sat 5 Dec, 5–9pm",
+   "end": "2026-12-05",
+   "venue": "Gasworks Arts Park, Albert Park",
+   "note": "This Saturday: an evening makers' market of ceramics, jewellery and textiles under the stars, with entertainment."
+  },
+  {
+   "section": "Markets",
+   "name": "McClelland Makers Market",
+   "url": "https://www.mcclellandmarket.com.au/markets/december",
+   "when": "Sun 6 Dec, 9am–2pm",
+   "end": "2026-12-06",
+   "venue": "McClelland Sculpture Park + Gallery, Langwarrin",
+   "price": "Gold coin entry",
+   "note": "This Sunday: about 100 handmade stalls in the bushland sculpture park, plus local beer and cider, live music, Santa 10am–12pm and free gallery entry."
+  }
+ ]
+}

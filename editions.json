@@ -1,6 +1,30 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "edition": 7,
+      "file": "editions/2026-12-03.html",
+      "title": "Week of Thu 3 Dec 2026",
+      "top_picks": [
+        {
+          "name": "Jimmy Barnes: Behind the Songs Tour",
+          "when": "Thu 18 Feb 2027",
+          "venue": "Palais Theatre, St Kilda"
+        },
+        {
+          "name": "Tony Hinchcliffe: Live Down Under",
+          "when": "Wed 21 – Sun 25 Jul 2027, 8pm",
+          "venue": "Crown Live, Southbank"
+        },
+        {
+          "name": "Capital.com Australian Open (golf), with Rory McIlroy",
+          "when": "Thu 3 – Sun 6 Dec",
+          "venue": "Kingston Heath Golf Club, Heatherton"
+        }
+      ],
+      "item_count": 41
+    },
+    {
       "date": "2026-11-26",
       "edition": 6,
       "file": "editions/2026-11-26.html",
