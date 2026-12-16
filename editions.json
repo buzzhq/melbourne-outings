@@ -1,6 +1,30 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "edition": 9,
+      "file": "editions/2026-12-17.html",
+      "title": "Week of Thu 17 Dec 2026",
+      "top_picks": [
+        {
+          "name": "Level 42: World Machine and greatest hits",
+          "when": "Fri 22 Jan 2027",
+          "venue": "Palais Theatre, St Kilda"
+        },
+        {
+          "name": "Paul Simon: A Quiet Celebration Tour (second Melbourne show)",
+          "when": "Wed 7 Apr 2027, 7pm (new); Tue 6 Apr sold out",
+          "venue": "Margaret Court Arena"
+        },
+        {
+          "name": "A Midsummer Night's Dream (Australian Shakespeare Company)",
+          "when": "Season opens Fri 18 Dec, runs to Sat 23 Jan 2027",
+          "venue": "Southern Cross Lawn, Royal Botanic Gardens Melbourne"
+        }
+      ],
+      "item_count": 38
+    },
+    {
       "date": "2026-12-10",
       "edition": 8,
       "file": "editions/2026-12-10.html",
