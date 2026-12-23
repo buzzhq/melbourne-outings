@@ -1,6 +1,30 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "edition": 10,
+      "file": "editions/2026-12-24.html",
+      "title": "Week of Thu 24 Dec 2026",
+      "top_picks": [
+        {
+          "name": "UB40 with Soul II Soul: The Unstoppable Tour",
+          "when": "Thu 20 May 2027, 7pm",
+          "venue": "Margaret Court Arena, Melbourne"
+        },
+        {
+          "name": "Radiohead",
+          "when": "Thu 13, Fri 14, Sun 16, Mon 17, Wed 19 & Thu 20 May 2027, 7:30pm",
+          "venue": "Rod Laver Arena, Melbourne"
+        },
+        {
+          "name": "NGV Friday Nights: Triennial",
+          "when": "Fridays 8 – 29 Jan 2027, 6pm–10pm",
+          "venue": "NGV International, St Kilda Rd"
+        }
+      ],
+      "item_count": 38
+    },
+    {
       "date": "2026-12-17",
       "edition": 9,
       "file": "editions/2026-12-17.html",

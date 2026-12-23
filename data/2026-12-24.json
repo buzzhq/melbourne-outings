@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-24",
+  "edition": 10,
+  "title": "Week of Thu 24 Dec 2026",
+  "items": [
+    {
+      "section": "Hikes",
+      "name": "Badger Weir Park (Lyrebird & Slip Creek walks), Yarra Ranges NP",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/yarra-ranges-national-park/attractions/healesville-and-the-black-spur/things-to-do/Badger-Weir",
+      "when": "Any day; cool fern-gully shade ideal for Mon's 29°C or Tue's 39°C heat",
+      "venue": "Badger Weir Rd, near Healesville (about 1 hr 15 min from the CBD)",
+      "price": "Free",
+      "note": "Easy 1.1–1.4 km tracks (Coranderrk is stroller-friendly; Lyrebird and Slip Creek loop past tree ferns and a cool mountain weir) under towering mountain ash — a shaded Yarra Ranges refuge when summer temperatures spike."
+    },
+    {
+      "section": "Hikes",
+      "name": "George Bass Coastal Walk (Kilcunda to Punchbowl)",
+      "url": "https://www.basscoast.vic.gov.au/explore/leisure-and-recreation/george-bass-coastal-walk",
+      "when": "Any day; mild 22–24°C Sat–Sun makes for comfortable coastal walking",
+      "venue": "Punchbowl Rd (San Remo outskirts) to Bass Highway, Kilcunda (about 1 hr 45 min from the CBD)",
+      "price": "Free",
+      "note": "A 7 km one-way cliff-top trail above Bass Strait beaches with steady sea breezes, sweeping ocean views and easy pub lunch stops in Kilcunda or San Remo."
+    },
+    {
+      "section": "Hikes",
+      "name": "Plenty Gorge Parklands (Blue Lake & Gorge lookouts)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/plenty-gorge-parklands",
+      "when": "Any day; best early morning for kangaroo sightings",
+      "venue": "Plenty Gorge Parklands, 20 km north-east of the CBD",
+      "price": "Free",
+      "note": "Close-in Boxing Day weekend escape with dramatic gorge rim views, Blue Lake walking tracks and reliable eastern grey kangaroo sightings without a long holiday drive."
+    },
+    {
+      "section": "Bike",
+      "name": "Gardiners Creek Trail (Kooyong to Blackburn)",
+      "url": "https://www.monash.vic.gov.au/About-Us/News/2026/Discover-Gardiners-Creek-Trail-this-Biketober",
+      "when": "Any day; mild 22–24°C Sat–Sun",
+      "venue": "Links the Main Yarra Trail at Kooyong east through Glen Iris, Ashwood and Burwood to Blackburn",
+      "price": "Free",
+      "note": "A leafy, mostly off-road eastern-suburbs creek corridor close to Bentleigh East, lined with parks, wetlands and cafe stops for an easy holiday morning spin."
+    },
+    {
+      "section": "Bike",
+      "name": "Maribyrnong River Trail (Footscray to Brimbank Park)",
+      "url": "https://en.wikipedia.org/wiki/Maribyrnong_River_Trail",
+      "when": "Any day",
+      "venue": "Footscray to Brimbank Park, western Melbourne",
+      "price": "Free",
+      "note": "A flat, scenic 25 km riverside shared path passing Pipemakers Park, boathouses and city-skyline lookouts — easy to turn into a shorter family out-and-back."
+    },
+    {
+      "section": "Bike",
+      "name": "Darebin Creek Trail",
+      "url": "https://www.whittlesea.vic.gov.au/Services/Parking-roads-and-transport/Roads-footpaths-and-bike-paths/Darebin-Creek-Trail",
+      "when": "Any day",
+      "venue": "Northern suburbs, from the Main Yarra Trail up through Bundoora, Thomastown and Epping to Wollert",
+      "price": "Free",
+      "note": "A 25 km sealed shared trail winding past creekside wetlands, Darebin Parklands and shaded bushland — a quieter northern alternative to the Main Yarra."
+    },
+    {
+      "section": "Bike",
+      "name": "High Country Rail Trail (Wodonga to Shelley)",
+      "url": "https://www.railtrails.org.au/trails/high-country-rail-trail/",
+      "when": "Any day (summer school-holiday regional trip)",
+      "venue": "Wodonga to Tallangatta and Shelley, north-east Victoria (approx. 300 km from Melbourne)",
+      "price": "Free",
+      "note": "An 81 km sealed and fine-gravel rail trail skirting Lake Hume across the iconic Sandy Creek Bridge — ideal as a multi-day or section ride if heading up the Hume over the holidays."
+    },
+    {
+      "section": "Music",
+      "name": "The Cat Empire with Orchestra Victoria",
+      "url": "https://whatson.melbourne.vic.gov.au/things-to-do/the-cat-empire-with-orchestra-victoria",
+      "when": "Sat 16 Jan 2027, 6pm–10pm",
+      "end": "2027-01-16",
+      "venue": "Sidney Myer Music Bowl, Melbourne",
+      "price": "$90–$250 (under 2 free)",
+      "note": "A one-night hometown orchestral homecoming blending The Cat Empire's brassy funk-jazz energy with Orchestra Victoria, Gondwana Children's Choir and Arte Kanela's flamenco dancers under the Bowl."
+    },
+    {
+      "section": "Music",
+      "name": "Foreverafter 2027: The Presets, Cut Copy, Bag Raiders & Ladyhawke",
+      "url": "https://www.frontiertouring.com/current-tours/foreverafter-2027/foreverafter-2027-17-jan-mel",
+      "when": "Sun 17 Jan 2027",
+      "end": "2027-01-17",
+      "venue": "Sidney Myer Music Bowl, Melbourne",
+      "price": "$159.90–$199.90",
+      "note": "A nostalgic Australian indie-electronic summer bill packing The Presets, Cut Copy, Bag Raiders and Ladyhawke into one licensed all-ages afternoon at the Bowl."
+    },
+    {
+      "section": "Music",
+      "name": "Circoloco Melbourne",
+      "url": "https://www.cultr.com/news/circoloco-announces-return-to-melbournes-sidney-myer-music-bowl-for-january-2027/",
+      "when": "Sat 23 Jan 2027",
+      "end": "2027-01-23",
+      "venue": "Sidney Myer Music Bowl, Melbourne",
+      "price": "See ticketing",
+      "note": "Ibiza's famed underground house and techno institution returns to the Bowl for a big midsummer open-air day-to-night session."
+    },
+    {
+      "section": "Music",
+      "name": "System Of A Down with Faith No More",
+      "url": "https://systemofadown.ticketek.com.au/",
+      "when": "Wed 27 Jan 2027, 7:30pm",
+      "end": "2027-01-27",
+      "venue": "Marvel Stadium, Docklands",
+      "price": "See Ticketek",
+      "note": "A rare stadium double-bill pairing two 90s/2000s alt-metal heavyweights — System Of A Down and Faith No More — in their only Melbourne date."
+    },
+    {
+      "section": "Tours",
+      "top": true,
+      "name": "UB40 with Soul II Soul: The Unstoppable Tour",
+      "url": "https://margaretcourtarena.com.au/event/ub40-the-unstoppable-tour-melbourne-2027/",
+      "when": "Thu 20 May 2027, 7pm",
+      "end": "2027-05-20",
+      "venue": "Margaret Court Arena, Melbourne",
+      "price": "Tickets on sale via AXS",
+      "note": "Four founding members of UB40 celebrate 50 years of reggae-pop anthems alongside British soul icons Soul II Soul — right in the classic hits sweet spot."
+    },
+    {
+      "section": "Tours",
+      "name": "Micky Dolenz: 60 Years of The Monkees",
+      "url": "https://www.palaistheatre.com.au/all-events/micky-dolenz-tickets-ae1692476",
+      "when": "Sat 22 May 2027, 7:30pm (doors 6:30pm)",
+      "end": "2027-05-22",
+      "venue": "Palais Theatre, St Kilda",
+      "price": "General onsale open",
+      "note": "The Monkees' original lead voice brings a 60th-anniversary celebration of 60s pop classics to the Palais Theatre for one Melbourne night."
+    },
+    {
+      "section": "Tours",
+      "top": true,
+      "name": "Radiohead",
+      "url": "https://rodlaverarena.com.au/event/radiohead-melbourne-2027/",
+      "when": "Thu 13, Fri 14, Sun 16, Mon 17, Wed 19 & Thu 20 May 2027, 7:30pm",
+      "end": "2027-05-20",
+      "venue": "Rod Laver Arena, Melbourne",
+      "price": "Tickets via AXS",
+      "note": "Radiohead's first Australian tour in 15 years — a massive six-night Melbourne arena residency from one of modern rock's greatest live bands."
+    },
+    {
+      "section": "Tours",
+      "name": "Dinosaur Jr. (rescheduled + 2nd Melbourne show added)",
+      "url": "https://www.frontiertouring.com/dinosaurjr",
+      "when": "Wed 22 Sep 2027 (new show on sale; Tue 21 Sep sold out)",
+      "end": "2027-09-22",
+      "venue": "The Forum, Melbourne",
+      "price": "$99.90 GA / $129.90 Early Entry",
+      "note": "Just announced 17 Dec: the US alt-rock pioneers shifted their January tour to September and added a second Forum Melbourne night now on general sale."
+    },
+    {
+      "section": "Tours",
+      "name": "Bruno Mars: The Romantic Tour (with Tyla & Anderson .Paak)",
+      "url": "https://www.marvelstadium.com.au/news/1595701/bruno-mars-expands-the-romantic-tour-to-marvel-stadium",
+      "when": "Four Melbourne nights including Tue 23 & Wed 24 Feb 2027",
+      "end": "2027-02-24",
+      "venue": "Marvel Stadium, Docklands",
+      "price": "Tickets via Ticketmaster",
+      "note": "Mars's first headline stadium tour in nearly a decade expanded to four Marvel Stadium shows, joined by Tyla and Silk Sonic partner Anderson .Paak as DJ Pee .Wee."
+    },
+    {
+      "section": "Comedy",
+      "name": "Sara Pascoe (UK): JAZZ",
+      "url": "https://www.comedyfestival.com.au/news/just-announced-international-guest-artists-heading-to-melbourne-in-2027/",
+      "when": "Wed 31 Mar – Thu 15 Apr 2027",
+      "end": "2027-04-15",
+      "venue": "Melbourne Town Hall & Max Watt's",
+      "price": "Tickets on sale now",
+      "note": "Razor-sharp UK stand-up and panel-show favourite returns to MICF with a brand-new hour inspired by her dad's eccentric 18-CD jazz take on Ulysses."
+    },
+    {
+      "section": "Comedy",
+      "name": "Mark Watson (UK): The Threshold",
+      "url": "https://www.comedyfestival.com.au/news/just-announced-international-guest-artists-heading-to-melbourne-in-2027/",
+      "when": "Thu 25 Mar – Sun 18 Apr 2027",
+      "end": "2027-04-18",
+      "venue": "Victoria Hotel, Melbourne",
+      "price": "Tickets on sale now",
+      "note": "High-energy British stand-up and Taskmaster UK alumnus brings a full festival season of his smart, neurotic observational comedy."
+    },
+    {
+      "section": "Comedy",
+      "name": "John Kearns (UK)",
+      "url": "https://www.comedyfestival.com.au/news/just-announced-international-guest-artists-heading-to-melbourne-in-2027/",
+      "when": "MICF 2027 (24 Mar – 18 Apr 2027)",
+      "end": "2027-04-18",
+      "venue": "Melbourne International Comedy Festival",
+      "price": "Tickets on sale now",
+      "note": "Two-time Edinburgh Comedy Award winner and Taskmaster favourite returns with his deadpan, surreal brand of British stand-up."
+    },
+    {
+      "section": "Comedy",
+      "name": "Li Jin Hao (Singapore/UK): Falling From A Moon",
+      "url": "https://www.comedyfestival.com.au/news/just-announced-international-guest-artists-heading-to-melbourne-in-2027/",
+      "when": "Thu 25 Mar – Sun 18 Apr 2027",
+      "end": "2027-04-18",
+      "venue": "ACMI, Fed Square",
+      "price": "Tickets on sale now",
+      "note": "2026 Edinburgh Comedy Award Best Show nominee brings a bold, offbeat new stand-up hour for a full Melbourne run."
+    },
+    {
+      "section": "Sport",
+      "name": "A-League Double-Header: Melbourne City v Auckland FC & Sydney FC",
+      "url": "https://www.austadiums.com/city/melbourne/events",
+      "when": "Sun 27 Dec 2026; Women 3:15pm, Men 6pm",
+      "end": "2026-12-27",
+      "venue": "AAMI Park, Melbourne",
+      "price": "See Ticketek",
+      "note": "Post-Christmas Sunday football double-header at AAMI Park with City Women facing Sydney FC followed by City Men hosting Auckland FC."
+    },
+    {
+      "section": "Sport",
+      "name": "A-League Double-Header: Melbourne Victory v Wellington Phoenix",
+      "url": "https://www.austadiums.com/city/melbourne/events",
+      "when": "Tue 29 Dec 2026; Women 4:15pm, Men 7pm",
+      "end": "2026-12-29",
+      "venue": "AAMI Park, Melbourne",
+      "price": "See Ticketek",
+      "note": "Trans-Tasman holiday clash at AAMI Park — a great evening outing once Tuesday's 39°C daytime heat starts to cool."
+    },
+    {
+      "section": "Sport",
+      "name": "BBL|16: Renegades v Brisbane Heat & Stars v Hobart Hurricanes",
+      "url": "https://www.austadiums.com/city/melbourne/events",
+      "when": "Sun 10 Jan 7:15pm (Renegades) & Thu 14 Jan 7:15pm (Stars)",
+      "end": "2027-01-14",
+      "venue": "Junction Oval (10 Jan) & MCG (14 Jan)",
+      "price": "See Ticketek",
+      "note": "Two mid-January Big Bash nights to follow the New Year's MCG derbies — intimate cricket at Junction Oval and prime-time T20 under lights at the G."
+    },
+    {
+      "section": "Sport",
+      "name": "Australian Open 2027: AO Opening Week & AO 1 Point Slam",
+      "url": "https://ausopen.com/articles/news/ao-1-point-slam-state-champions-claim-their-tickets-melbourne-park",
+      "when": "Mon 11 – Sat 16 Jan 2027 (1 Point Slam Wed 13 Jan, 7:30pm)",
+      "end": "2027-01-16",
+      "venue": "Melbourne Park & Rod Laver Arena",
+      "price": "See ausopen.com",
+      "note": "Qualifying, practice matches and the sudden-death AO 1 Point Slam (where 16 grassroots state champions take on pros for a shot at glory on Rod Laver Arena)."
+    },
+    {
+      "section": "Basketball",
+      "name": "WNBL: Southside Melbourne Flyers v Townsville Fire",
+      "url": "https://www.austadiums.com/city/melbourne/events",
+      "when": "Tue 29 Dec 2026, 7pm",
+      "end": "2026-12-29",
+      "venue": "State Basketball Centre, Wantirna South",
+      "price": "See WNBL ticketing",
+      "note": "Live pro hoops in Melbourne over the Christmas–New Year week (and air-conditioned relief on Tuesday's 39°C forecast) while both NBL teams are on the road."
+    },
+    {
+      "section": "Basketball",
+      "name": "NBL: Melbourne United return to John Cain Arena v Perth Wildcats",
+      "url": "https://www.austadiums.com/sport/teams/melbourne-united",
+      "when": "Sun 7 Feb 2027, 5pm",
+      "end": "2027-02-07",
+      "venue": "John Cain Arena, Melbourne",
+      "price": "See Ticketek",
+      "note": "United's first game back at John Cain Arena after the Australian Open — against their perennial NBL rivals, the Perth Wildcats (followed by Illawarra on Sat 13 Feb, 5:30pm)."
+    },
+    {
+      "section": "Basketball",
+      "name": "NBL Throwdown: Melbourne United v SE Melbourne Phoenix",
+      "url": "https://whatson.melbourne.vic.gov.au/things-to-do/nbl-melbourne-united-v-south-east-melbourne-phoenix-2027",
+      "when": "Thu 11 Feb 2027, 7:30pm",
+      "end": "2027-02-11",
+      "venue": "John Cain Arena, Melbourne",
+      "price": "See AXS / Ticketek",
+      "note": "Late-season Melbourne derby under the JCA lights with playoff seeding on the line — book early as Throwdowns reliably sell out."
+    },
+    {
+      "section": "Theatre",
+      "name": "Richard III (Melbourne Theatre Company)",
+      "url": "https://www.mtc.com.au/plays-and-tickets/whats-on/season-2027/richard-iii",
+      "when": "Sat 13 Feb – Sat 20 Mar 2027",
+      "end": "2027-03-20",
+      "venue": "Arts Centre Melbourne, Fairfax Studio",
+      "price": "Tickets on sale via MTC",
+      "note": "Award-winning actor Kate Mulvany adapts and stars in a one-person reimagining of Shakespeare's most notorious villain."
+    },
+    {
+      "section": "Theatre",
+      "name": "A Delicate Balance (Melbourne Theatre Company)",
+      "url": "https://www.mtc.com.au/plays-and-tickets/whats-on/season-2027",
+      "when": "Sat 3 Apr – Sat 15 May 2027",
+      "end": "2027-05-15",
+      "venue": "Southbank Theatre, The Sumner",
+      "price": "Tickets via MTC",
+      "note": "Edward Albee's Pulitzer Prize-winning family drama joins MTC's 2027 season in Southbank."
+    },
+    {
+      "section": "Theatre",
+      "name": "Matilda the Musical (Melbourne 2027 return)",
+      "url": "https://sobinge.com.au/theatre-shows-musicals-australia-2027-33349",
+      "when": "From October 2027",
+      "end": "2027-10-31",
+      "venue": "Melbourne (dates & venue details releasing soon)",
+      "price": "TBA",
+      "note": "Tim Minchin and Dennis Kelly's Olivier- and Tony-winning hit musical is locked in to return to Melbourne late in 2027 — one to keep on the family radar."
+    },
+    {
+      "section": "Exhibitions",
+      "top": true,
+      "name": "NGV Friday Nights: Triennial",
+      "url": "https://artsreview.com.au/ngv-friday-nights-triennial/",
+      "when": "Fridays 8 – 29 Jan 2027, 6pm–10pm",
+      "end": "2027-01-29",
+      "venue": "NGV International, St Kilda Rd",
+      "price": "Ticketed (NGV)",
+      "note": "Just announced 22 Dec: strictly four summer Fridays of after-hours access to all four floors of NGV Triennial, with live Australian Art Orchestra pop-ups, DJs, bars and dining."
+    },
+    {
+      "section": "Exhibitions",
+      "name": "Brickvention 2027",
+      "url": "https://www.brickvention.melbourne/",
+      "when": "Fri 15 – Sun 17 Jan 2027",
+      "end": "2027-01-17",
+      "venue": "Royal Exhibition Building, Carlton",
+      "price": "Ticketed (book ahead)",
+      "note": "Australia's premier LEGO fan exhibition fills the Royal Exhibition Building with creations from 300+ builders, train displays, giant mosaic builds and a Play Zone — top school-holiday pick for Alon."
+    },
+    {
+      "section": "Exhibitions",
+      "name": "You Have a New Memory",
+      "url": "https://www.slv.vic.gov.au/exhibitions/yhanm-2026/",
+      "when": "Daily until Sun 27 Jun 2027",
+      "end": "2027-06-27",
+      "venue": "Victoria Gallery, State Library Victoria",
+      "price": "Free",
+      "note": "A thoughtful, free slideshow-style dive into State Library Victoria's vaults exploring how archives — and our phones — curate memory."
+    },
+    {
+      "section": "Exhibitions",
+      "name": "Spartans & ANZACs",
+      "url": "https://howqua.content.vic.gov.au/site-290/exhibitions/spartans-anzacs",
+      "when": "Daily until Sun 11 Apr 2027",
+      "end": "2027-04-11",
+      "venue": "Shrine of Remembrance, Melbourne",
+      "price": "Free",
+      "note": "A free Shrine exhibition drawing parallels between ancient Spartan and ANZAC ideals of service, endurance and remembrance."
+    },
+    {
+      "section": "Markets",
+      "name": "Bourne Local Market (Elwood)",
+      "url": "https://whatsonstkilda.com/article/the-best-markets-in-st-kilda-and-southside",
+      "when": "Sat 16 Jan 2027, 4pm–9pm (also 14 Feb & 21 Mar)",
+      "end": "2027-01-16",
+      "venue": "Elwood Park Reserve, Elwood",
+      "price": "Free entry",
+      "note": "Bayside twilight makers' market with Victorian artisans, gourmet food stalls, live music and kids' activities right by Elwood beach."
+    },
+    {
+      "section": "Markets",
+      "name": "Thank Truck It's Friday",
+      "url": "https://whatsonstkilda.com/article/the-best-markets-in-st-kilda-and-southside",
+      "when": "Launches Fri 22 Jan 2027, 4pm–9pm (plus Thu 29 Jan at St Kilda Beach)",
+      "end": "2027-01-29",
+      "venue": "Alma Park, St Kilda East",
+      "price": "Free entry",
+      "note": "A brand-new Friday evening food-truck and live-music series rolling into Alma Park — easy bayside dinner without cooking."
+    },
+    {
+      "section": "Markets",
+      "name": "Nite Bites Night Market",
+      "url": "https://whatsonstkilda.com/article/the-best-markets-in-st-kilda-and-southside",
+      "when": "Thursdays, 2pm–8pm",
+      "venue": "Kingsway Reserve, South Melbourne",
+      "price": "Free entry",
+      "note": "Fourteen global street-food trucks (bánh mì, slow-cooked meats, wok noodles, Dutch poffertjes), live music and a pop-up bar on the grass."
+    },
+    {
+      "section": "Markets",
+      "name": "St Kilda Esplanade Market",
+      "url": "https://whatsonstkilda.com/article/the-best-markets-in-st-kilda-and-southside",
+      "when": "Sundays, 10am–4pm",
+      "venue": "Upper Esplanade, St Kilda",
+      "price": "Free entry",
+      "note": "Melbourne's classic beachside Sunday makers' market since 1970 — handmade art, design stalls and food trucks easy to pair with a summer foreshore walk."
+    }
+  ]
+}
